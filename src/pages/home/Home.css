@@ -1,0 +1,12 @@
+/**
+ * File: src/pages/home/Home.css
+ * Structure: src/pages/home/
+ *   - Home.css
+ *   - Home.jsx
+ */
+
+.homeContainer {
+  display: flex;
+  width: 100%;
+  background-color: #f8fcff;
+}

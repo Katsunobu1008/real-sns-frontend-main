@@ -1,0 +1,14 @@
+/**
+ * File: src/components/feed/Feed.css
+ * Structure: src/components/feed/
+ *   - Feed.css
+ *   - Feed.jsx
+ */
+
+.feed {
+  flex: 6;
+}
+
+.feedWrapper {
+  padding: 20px;
+}
